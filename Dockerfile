@@ -73,7 +73,7 @@ COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 
-# Crear directorio para logs de nginx
+# Crear directorios para nginx
 RUN mkdir -p /var/log/nginx /var/lib/nginx/tmp /run/nginx
 RUN chown -R nginx:nginx /var/log/nginx /var/lib/nginx /run/nginx
 

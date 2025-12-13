@@ -245,7 +245,7 @@ export default function PrivacyPage() {
               <p className="text-muted-foreground">
                 Puede deshabilitar las cookies en su navegador, pero esto afectará la funcionalidad del servicio
                 (especialmente la autenticación). Para más información, consulte nuestra{" "}
-                <Link href="/cookies" className="text-primary hover:underline">
+                <Link href="/#" className="text-primary hover:underline">
                   Política de Cookies
                 </Link>
                 .

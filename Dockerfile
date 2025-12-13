@@ -13,10 +13,10 @@ COPY package.json package-lock.json* pnpm-lock.yaml* ./
 
 # Instalar dependencias basado en el lock file disponible
 RUN \
-  if [ -f pnpm-lock.yaml ]; then \
-    corepack enable pnpm && pnpm install --frozen-lockfile; \
-  elif [ -f package-lock.json ]; then \
+  if [ -f package-lock.json ]; then \
     npm ci; \
+  elif [ -f pnpm-lock.yaml ]; then \
+    corepack enable pnpm && pnpm install --no-frozen-lockfile; \
   else \
     npm install; \
   fi
@@ -40,7 +40,9 @@ ENV NODE_ENV=production
 
 # Build de Next.js (genera carpeta .next/standalone)
 RUN \
-  if [ -f pnpm-lock.yaml ]; then \
+  if [ -f package-lock.json ]; then \
+    npm run build; \
+  elif [ -f pnpm-lock.yaml ]; then \
     corepack enable pnpm && pnpm run build; \
   else \
     npm run build; \

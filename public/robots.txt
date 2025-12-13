@@ -1,0 +1,11 @@
+# robots.txt for CloudCentinel
+# https://cloudcentinel.com
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+# Sitemap
+Sitemap: https://cloudcentinel.com/sitemap.xml

@@ -15,7 +15,7 @@ export function Header() {
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
             <span className="text-sm font-bold text-primary-foreground">CC</span>
           </div>
-          <span className="text-xl font-semibold tracking-tight">CloudCentinel</span>
+          <span className="text-xl font-semibold tracking-tight">Cloud Centinel</span>
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex">
